@@ -117,10 +117,10 @@ const styles = StyleSheet.create({
     position: 'absolute',
     width: 60,
     height: 60,
-    backgroundColor: '#3CB371',
+    backgroundColor: '#2196F3',
     borderRadius: 30,
     borderWidth: 3,
-    borderColor: '#256D45',
+    borderColor: '#0D47A1',
   },
   birdEye: {
     position: 'absolute',
