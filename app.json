@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "Flappy Bird",
+    "slug": "flappy-bird-expo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#70C5CE"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.yourname.flappybird"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#70C5CE"
+      },
+      "package": "com.yourname.flappybird"
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      [
+        "expo-av",
+        {
+          "microphonePermission": false
+        }
+      ]
+    ]
+  }
+}
